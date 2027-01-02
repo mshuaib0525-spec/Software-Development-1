@@ -1,0 +1,12 @@
+/build*/
+out/
+.vscode/
+.idea/
+.vs/
+*.exe
+*.o
+*.obj
+*.user
+*.tmp
+*.ndb
+.DS_Store
